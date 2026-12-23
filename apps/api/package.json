@@ -19,7 +19,7 @@
     "bcryptjs": "catalog:",
     "dotenv": "18.0.10",
     "drizzle-orm": "catalog:",
-    "hono": "^4.13.17",
+    "hono": "^4.13.26",
     "hono-openapi": "^1.5.0",
     "ioredis": "^6.0.0",
     "node-cron": "4.6.0",
